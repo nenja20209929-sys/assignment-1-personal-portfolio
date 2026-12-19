@@ -1,0 +1,127 @@
+.about{
+    background-color: rgb(17, 17, 78);
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    color: aliceblue;
+    border-radius: 30px;
+    padding: 50px;
+}
+.link {
+ display: flex;
+  gap: 40px;
+  width: fit-content;
+  margin: 40px auto 0;
+  text-align: center;
+
+}
+.link a {
+    background-color: rgb(48, 48, 119);
+    color:#f1f7fc;
+    text-align: center;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border: 2px solid #477398;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px ;
+    
+   
+    
+}
+   
+
+.my{
+    background-color: rgb(224, 233, 233);
+   
+    padding: 50px;;
+ border-radius: 30px;
+width: 70%;   
+margin:20px auto;
+
+}
+.my img{
+    width: 20%;
+    border-radius: 40px;
+}
+.my p{
+    text-align: right;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+.skils{
+   padding: 50px;;
+ border-radius: 30px;
+width: 70%;   
+margin:20px auto;
+ background-color: rgb(224, 233, 233);
+ font-size: 20px;
+ 
+
+
+}
+.skils-container{
+
+    display:flex ;
+    padding-left: 30px;
+    gap: 50px;
+}
+.skils-card{
+  padding:40px 30px;
+  border-radius:30px;
+  margin-left: 30px;
+border-radius: 30px;
+background-color: rgb(155, 176, 194);
+box-shadow:0 5px 15px ;
+}
+.exper{
+     padding: 50px;
+ border-radius: 30px;
+width: 70%;   
+margin:20px auto;
+background-color: rgb(224, 233, 233);
+ font-size: 20px;
+ 
+}
+.exper-items{ 
+    padding: 17px 25px;
+    background-color:rgb(155, 176, 194);
+    border-radius: 30px;
+    margin-bottom: 30px;
+box-shadow:0 5px 15px ;
+
+}
+.exper-items img{
+    width: 15%;
+    padding-top: 15px;
+    padding-left: 30px;
+}
+.exper-info{
+    flex: 1;
+}
+.contect{
+     padding: 50px;;
+ border-radius: 30px;
+width: 70%;   
+margin:20px auto;
+ background-color: rgb(17, 17, 78);
+ font-size: 20px;
+ color: #f1f7fc;
+}
+.contectlink{
+    margin-top: 35px;
+    display: flex;
+    gap: 20px;
+}
+.contectlink a{
+    text-decoration: none;
+    color: #f1f7fc;
+    padding: 20px 25px;
+    border-radius: 15px;
+    background-color: rgb(87, 87, 167);
+    border-radius: 25px;
+    border: 2px solid #477398;
+    box-shadow:0 5px 15px ;
+}
